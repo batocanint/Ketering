@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ketering Zalogaj – ketering za proslave, poslovne događaje i slatke stolove u Kruševcu i okolini.">
+  <title>Ketering Zalogaj – Kruševac</title>
+  <link rel="icon" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+
+<header class="zaglavlje">
+<a href="#pocetna" class="logo-link">
+    <img src="images/logo.png"
+         alt="Ketering Zalogaj Kruševac"
+         class="logo">
+</a>
+<button class="hamburger" id="hamburger" aria-label="Otvori meni">☰</button>
+<nav class="meni" id="meni">
+<a href="#ponuda">Ponuda</a>
+<a href="#o-nama">O nama</a>
+<a href="#galerija">Galerija</a>
+<a href="#kontakt">Kontakt</a>
+</nav>
+</header>
+
+<main>
+
+<section class="hero">
+<div>
+<h1>Domaća trpeza za vaše posebne trenutke</h1>
+<p>Ketering za proslave, poslovne događaje i slatke stolove u Kruševcu i okolini.</p>
+<a href="#kontakt" class="dugme">Zatraži ponudu</a>
+</div>
+</section>
+
+<section id="ponuda" class="sekcija">
+<h2>Naša ponuda</h2>
+<div class="kartice">
+<article class="kartica">
+<img src="https://picsum.photos/id/431/600/400" alt="Postavljen sto sa predjelima za
+proslavu">
+<div class="kartica-telo">
+<h3>Proslave</h3>
+<p>Rođendani, krštenja i porodična slavlja. Topla jela, predjela i salate po vašem
+izboru.</p>
+<p class="cena">od 1.500 din po osobi</p>
+<a href="#kontakt" class="dugme">Pošalji upit</a>
+</div>
+</article>
+
+<article class="kartica">
+<img src="https://picsum.photos/id/292/600/400" alt="Švedski sto za poslovni
+događaj">
+<div class="kartica-telo">
+<h3>Poslovni ketering</h3>
+<p>Konferencije, sastanci i otvaranja. Finger food, sendviči i kafe pauze. Bogata i raznovrsna ponuda.</p>
+<p class="cena">od 1.200 din po osobi</p>
+<a href="#kontakt" class="dugme">Pošalji upit</a>
+</div>
+</article>
+<article class="kartica">
+<img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600&h=400&fit=crop" alt="Slatki sto – kolači i deserti">
+<div class="kartica-telo">
+<h3>Slatki sto</h3>
+<p>Domaći kolači, torte i voćni aranžmani, lepo složeni i spremni za goste.</p>
+<p class="cena">od 600 din po osobi</p>
+<a href="#kontakt" class="dugme">Pošalji upit</a>
+</div>
+</article>
+<article class="kartica">
+<img src="images/rodjendan.jpg" alt="Torta sa svećicama">
+<div class="kartica-telo">
+<h3>Dečiji rođendani</h3>
+<p>Organizacija dečijih rođendana.U ponudi imamao hranu i piće za sve uzraste.</p>
+<p class="cena">od 1000 din po osobi</p>
+<a href="#kontakt" class="dugme">Pošalji upit</a>
+</div>
+</article>
+
+</div>
+</section>
+<section id="kalkulator" class="sekcija sekcija-kalkulator">
+<div class="kalkulator">
+<h3>Okvirna cena</h3>
+<div class="kalkulator-polja">
+<div>
+<label for="broj-gostiju">Broj gostiju</label>
+<input type="number" id="broj-gostiju" min="20" value="50">
+</div>
+<div>
+<label for="paket">Paket</label>
+<select id="paket">
+<option value="proslava">Proslave</option>
+<option value="poslovni">Poslovni ketering</option>
+<option value="slatki">Slatki sto</option>
+<option value="rodjendan">Dečiji rođendani</option>
+</select>
+</div>
+<button id="izracunaj" class="dugme">Izračunaj</button>
+</div>
+<p id="rezultat" class="rezultat"></p>
+<p class="napomena">Za više od 100 gostiju odobravamo popust od 10%. Konačna cena
+zavisi od menija.</p>
+</div>
+</section>
+
+<section id="o-nama" class="sekcija o-nama">
+<img src="https://picsum.photos/id/225/700/500" alt="Kuhinja ketering firme Zalogaj">
+<div>
+<h2>O nama</h2>
+<p>Zalogaj je porodična ketering firma iz Kruševca. Kuvamo po domaćim receptima, od
+sezonskih namirnica lokalnih proizvođača.</p>
+<p>Za vas brinemo o svemu: od menija i dostave do postavke stola. Vi se posvetite
+gostima.</p>
+</div>
+</section>
+<section id="galerija" class="sekcija">
+<h2>Galerija</h2>
+<div class="galerija">
+<img src="https://picsum.photos/id/429/400/300" alt="Predjelo na tanjiru">
+<img src="https://picsum.photos/id/488/400/300" alt="Svež hleb">
+<img src="https://picsum.photos/id/493/400/300" alt="Sezonsko voće">
+<img src="https://picsum.photos/id/630/400/300" alt="Postavljen sto">
+<img src="https://picsum.photos/id/835/400/300" alt="Salata">
+<img src="https://picsum.photos/id/1060/400/300" alt="Kafa za poslovni sastanak">
+</div>
+</section>
+<section id="kontakt" class="sekcija kontakt">
+<h2>Pošaljite upit</h2>
+<p>Javićemo vam se u roku od 24 sata sa predlogom menija.</p>
+
+<form
+    class="forma"
+    id="forma"
+    action="https://formspree.io/f/xyejkjav"
+    method="POST">
+<div>
+<label for="ime">Ime i prezime</label>
+<input type="text" id="ime" name="ime" required>
+</div>
+<div>
+<label for="telefon">Telefon</label>
+<input type="tel" id="telefon" name="telefon" placeholder="06x xxx xxxx" required>
+</div>
+<div>
+<label for="email">E-mail</label>
+<input type="email" id="email" name="email">
+</div>
+<div>
+<label for="adresa">Adresa događaja</label>
+<input type="text" id="adresa" name="adresa" required>
+</div>
+<div>
+<label for="datum">Datum događaja</label>
+<input type="date" id="datum" name="datum" required>
+</div>
+<div>
+<label for="gosti">Broj gostiju</label>
+<input type="number" id="gosti" name="gosti" min="20" max="500" required>
+</div>
+<div>
+<label for="vrsta">Vrsta događaja</label>
+<select id="vrsta" name="vrsta">
+<option>Proslava</option>
+<option>Poslovni događaj</option>
+<option>Slatki sto</option>
+<option>Dečiji Rođendani</option>
+<option>Drugo</option>
+</select>
+</div>
+<div class="cela-sirina">
+<label for="poruka">Poruka</label>
+<textarea id="poruka" name="poruka" rows="4"></textarea>
+</div>
+<button type="submit" class="dugme" id="dugme-forme">
+    Pošalji upit
+</button>
+
+</form>
+
+<p id="poruka-forme"></p>
+</section>
+
+
+
+</main>
+
+<footer class="podnozje">
+<div>
+<h4>Kontakt</h4>
+<p>060 123 4567<br>info@zalogaj.rs</p>
+</div>
+<div>
+<h4>Radno vreme</h4>
+<p>Pon–Pet: 8–20h<br>Sub: 9–15h</p>
+</div>
+<div>
+<h4>Pratite nas</h4>
+<p>Instagram · Facebook</p>
+</div>
+</footer>
+
+
+
+
+
+</body>
+</html>

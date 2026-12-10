@@ -1,0 +1,212 @@
+/* ===== Promenljive ===== */
+:root {
+  --primarna: #A65D3F;
+  --primarna-tamnija: #81432F;
+  --tamna: #292A24;
+  --svetla: #FAF5ED;
+  --akcenat: #89936A;
+
+  --font-naslovi: 'Playfair Display', serif;
+  --font-tekst: 'Lato', sans-serif;
+  --radius: 12px;
+}
+
+
+/* ===== Osnova ===== */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+margin: 0;
+font-family: var(--font-tekst);
+line-height: 1.6;
+color: var(--tamna);
+background: var(--svetla);
+}
+h1, h2, h3 { font-family: var(--font-naslovi); line-height: 1.2; }
+img { max-width: 100%; display: block; }
+
+
+/* ===== Zaglavlje ===== */
+.zaglavlje {
+position: sticky;
+top: 0;
+z-index: 10;
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+align-items: center;
+padding: 14px 20px;
+background: var(--tamna);
+}
+.logo {
+font-family: var(--font-naslovi);
+font-size: 1.6rem;
+font-weight: 700;
+color: white;
+text-decoration: none;
+}
+.hamburger {
+background: none;
+border: none;
+color: white;
+font-size: 1.6rem;
+cursor: pointer;
+}
+
+.meni { display: none; width: 100%; flex-direction: column; gap: 12px; padding-top: 12px; }
+.meni.otvoren { display: flex; }
+.meni a { color: #e7e5e4; text-decoration: none; }
+/*.meni a:hover { color: #fbbf24; }*/
+
+@media (min-width: 768px) {
+.hamburger { display: none; }
+.meni { display: flex; flex-direction: row; width: auto; padding: 0; gap: 28px; }
+}
+
+/* ===== Dugme ===== */
+.dugme {
+display: inline-block;
+padding: 10px 22px;
+background: var(--primarna);
+color: white;
+border: none;
+border-radius: 999px;
+text-decoration: none;
+font: inherit;
+font-weight: 700;
+cursor: pointer;
+transition: background 0.2s;
+}
+.dugme:hover { background: var(--primarna-tamnija); }
+
+/* ===== Hero ===== */
+
+.hero {
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 75vh;
+padding: 40px 20px;
+text-align: center;
+color: white;
+background: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+url("https://picsum.photos/id/1080/1600/900") center / cover;
+}
+.hero h1 { font-size: clamp(2rem, 6vw, 3.5rem); margin: 0 0 12px; }
+.hero p { font-size: 1.2rem; max-width: 720px; margin: 0 auto 24px; }
+}
+
+/* ===== Sekcije ===== */
+.sekcija { padding: 64px 20px; max-width: 1100px; margin: 0 auto; }
+.sekcija h2 { font-size: 2rem; margin-top: 0; text-align: center; }
+/* ===== Kartice ponude ===== */
+.kartica {
+background: white;
+border-radius: var(--radius);
+overflow: hidden;
+box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+transition: transform 0.2s, box-shadow 0.2s;
+}
+.kartica:hover { transform:  scale(1.03); box-shadow: 0 12px 24px rgba(0,0,0,0.14); }
+.kartica img { width: 100%; height: 200px; object-fit: cover; }
+.kartica-telo { padding: 20px; }
+.kartica h3 { margin: 0 0 8px; }
+.cena { font-weight: 700; color: var(--akcenat); }
+
+.kartice { display: flex; flex-wrap: wrap; gap: 24px; }
+.kartica { flex: 1 1 280px; }
+/* ===== Polja forme ===== */
+label { display: block; font-weight: 700; margin-bottom: 4px; }
+input, select, textarea {
+width: 100%;
+padding: 10px 12px;
+border: 2px solid #d6d3d1;
+border-radius: 8px;
+font: inherit;
+background: white;
+}
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--primarna); }
+/* ===== Kalkulator ===== */
+.sekcija-kalkulator { padding-top: 0; }
+.kalkulator {
+padding: 24px;
+background: white;
+border-radius: var(--radius);
+border: 2px dashed var(--primarna);
+}
+.kalkulator h3 { margin-top: 0; }
+.kalkulator-polja { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; }
+.kalkulator-polja > div { flex: 1 1 180px; }
+.rezultat { font-size: 1.4rem; font-weight: 700; color: var(--primarna); min-height: 1.5em; }
+.napomena { font-size: 0.9rem; color: var(--siva); }
+
+/* ===== O nama ===== */
+.o-nama { display: grid; gap: 32px; align-items: center; }
+.o-nama h2 { text-align: center; }
+.o-nama img { border-radius: var(--radius); }
+@media (min-width: 768px) {
+.o-nama { grid-template-columns: 1fr 1fr; }
+}
+/* ===== Galerija ===== */
+.galerija {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+gap: 16px;
+}
+.galerija img { width: 100%; height: 200px; object-fit: cover; border-radius: 8px; }
+/* ===== Kontakt forma ===== */
+.kontakt { text-align: center; }
+.forma { display: grid; gap: 16px; text-align: left; max-width: 800px; margin: 0 auto; }
+.forma .dugme { justify-self: start; }
+@media (min-width: 768px) {
+.forma { grid-template-columns: 1fr 1fr; }
+.cela-sirina { grid-column: 1 / -1; }
+}
+/* ===== Footer ===== */
+.podnozje {
+display: flex;
+flex-wrap: wrap;
+gap: 24px;
+padding: 40px 20px;
+background: var(--tamna);
+color: #d6d3d1;
+}
+.podnozje > div { flex: 1 1 200px; }
+.podnozje h4 { color: white; margin-top: 0; font-family: var(--font-naslovi); }
+
+/* ===== Logo ===== */
+
+./* ===== Logo elipsastog oblika ===== */
+.logo-link {
+    display: inline-block;
+    line-height: 0;
+    flex-shrink: 0;
+}
+
+.logo-link img {
+    width: 125px;
+    height: 100px;
+    object-fit: cover;
+    border: 3px solid #ffffff;
+    border-radius: 50%;
+    background: #ffffff;
+    padding: 3px;
+}
+
+/* ===== Zaglavlje ===== */
+.zaglavlje {
+    padding: 8px 25px;
+    align-items: center;
+}
+
+/* ===== Mobilni uređaji ===== */
+@media (max-width: 767px) {
+    .logo-link img {
+        width: 95px;
+        height: 75px;
+    }
+
+    .zaglavlje {
+        padding: 8px 15px;
+    }
+}
