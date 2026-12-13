@@ -109,9 +109,3 @@ forma.addEventListener("submit", async (e) => {
 
 });
 
-// ===== Zatvori meni kad se klikne na link =====
-meni.querySelectorAll("a").forEach((link) => {
-link.addEventListener("click", () => {
-meni.classList.remove("otvoren");
-});
-});

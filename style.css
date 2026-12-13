@@ -176,7 +176,8 @@ color: #d6d3d1;
 
 /* ===== Logo ===== */
 
-./* ===== Logo elipsastog oblika ===== */
+/* ===== Logo u zaglavlju ===== */
+
 .logo-link {
     display: inline-block;
     line-height: 0;
@@ -184,29 +185,41 @@ color: #d6d3d1;
 }
 
 .logo-link img {
-    width: 125px;
-    height: 100px;
-    object-fit: cover;
-    border: 3px solid #ffffff;
+    width: 90px;
+    height: 72px;
+    object-fit: contain;
+    border: 2px solid #ffffff;
     border-radius: 50%;
     background: #ffffff;
-    padding: 3px;
+    padding: 2px;
 }
 
 /* ===== Zaglavlje ===== */
+
 .zaglavlje {
     padding: 8px 25px;
     align-items: center;
 }
 
 /* ===== Mobilni uređaji ===== */
+
 @media (max-width: 767px) {
     .logo-link img {
-        width: 95px;
-        height: 75px;
+        width: 70px;
+        height: 56px;
     }
 
     .zaglavlje {
         padding: 8px 15px;
+    }
+}
+/* Logo se pomera nagore kada se meni otvori */
+@media (max-width: 767px) {
+    .logo-link {
+        transition: transform 0.3s ease;
+    }
+
+    .zaglavlje:has(.meni.otvoren) .logo-link {
+        transform: translateY(-100px);
     }
 }
